@@ -1,0 +1,1490 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TikTok Revenue Intelligence Suite 2026 | The Balanced Middle Path Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0f;
+    --surface: #12121a;
+    --surface2: #1a1a26;
+    --border: rgba(255,255,255,0.07);
+    --accent: #fe2c55;
+    --accent2: #25f4ee;
+    --gold: #f5c842;
+    --text: #f0f0f5;
+    --muted: #7a7a9a;
+    --green: #22c55e;
+    --purple: #a855f7;
+    --radius: 14px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* HERO HEADER */
+  .hero {
+    position: relative;
+    padding: 60px 20px 40px;
+    text-align: center;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(254,44,85,0.18) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 40% at 80% 50%, rgba(37,244,238,0.08) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(254,44,85,0.12);
+    border: 1px solid rgba(254,44,85,0.3);
+    color: var(--accent);
+    padding: 6px 16px;
+    border-radius: 100px;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .badge .dot {
+    width: 6px; height: 6px;
+    background: var(--accent);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%,100%{opacity:1;transform:scale(1)}
+    50%{opacity:0.5;transform:scale(1.5)}
+  }
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 12px;
+    background: linear-gradient(135deg, #fff 40%, var(--accent2) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero h1 span {
+    background: linear-gradient(135deg, var(--accent) 0%, var(--gold) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero-sub {
+    color: var(--muted);
+    font-size: 15px;
+    max-width: 560px;
+    margin: 0 auto 8px;
+    line-height: 1.6;
+  }
+  .byline {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 24px;
+  }
+  .byline strong { color: var(--gold); }
+  .ayah-box {
+    display: inline-block;
+    background: rgba(245,200,66,0.08);
+    border: 1px solid rgba(245,200,66,0.2);
+    border-radius: 10px;
+    padding: 12px 24px;
+    font-size: 13px;
+    color: var(--gold);
+    font-style: italic;
+    max-width: 540px;
+    line-height: 1.6;
+  }
+
+  /* STATS BAR */
+  .stats-bar {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+  .stat-pill {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 8px 18px;
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .stat-pill .val { color: var(--accent2); font-weight: 600; font-size: 13px; }
+
+  /* NAV TABS */
+  .tab-nav {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    padding: 0 20px 30px;
+    flex-wrap: wrap;
+  }
+  .tab-btn {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: 10px 20px;
+    border-radius: 100px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+  .tab-btn:hover { border-color: rgba(254,44,85,0.4); color: var(--text); }
+  .tab-btn.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 500;
+  }
+
+  /* MAIN LAYOUT */
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px 60px;
+  }
+  .tab-content { display: none; }
+  .tab-content.active { display: block; }
+
+  /* CARDS */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px;
+    margin-bottom: 20px;
+  }
+  .card-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .card-title .icon {
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+    background: rgba(254,44,85,0.15);
+  }
+
+  /* GRID */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  @media(max-width:700px){
+    .grid-2,.grid-3{grid-template-columns:1fr}
+  }
+
+  /* FORM ELEMENTS */
+  .field { margin-bottom: 18px; }
+  .field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+  .field label .tip {
+    display: inline-block;
+    width: 14px; height: 14px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+    font-size: 9px;
+    text-align: center;
+    line-height: 14px;
+    cursor: help;
+    margin-left: 4px;
+    color: var(--muted);
+  }
+  input[type=number], select {
+    width: 100%;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 16px;
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  input[type=number]:focus, select:focus { border-color: var(--accent2); }
+  select option { background: #1a1a26; }
+
+  /* TOGGLE */
+  .toggle-group {
+    display: flex;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .toggle-group label {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 12px;
+    color: var(--muted);
+    transition: all 0.2s;
+    border-right: 1px solid var(--border);
+    text-transform: none;
+    letter-spacing: 0;
+    font-weight: 400;
+    margin: 0;
+  }
+  .toggle-group label:last-child { border-right: none; }
+  .toggle-group input[type=radio] { display: none; }
+  .toggle-group input[type=radio]:checked + label {
+    background: rgba(254,44,85,0.15);
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  /* SLIDER */
+  input[type=range] {
+    width: 100%;
+    accent-color: var(--accent);
+    height: 4px;
+    background: var(--surface2);
+    border-radius: 2px;
+    outline: none;
+    cursor: pointer;
+    border: none;
+    padding: 0;
+  }
+  .range-display {
+    display: flex; justify-content: space-between;
+    font-size: 11px; color: var(--muted);
+    margin-top: 4px;
+  }
+  .range-val {
+    font-size: 18px; font-weight: 700;
+    color: var(--accent2);
+    font-family: 'Syne', sans-serif;
+  }
+
+  /* CALCULATE BTN */
+  .calc-btn {
+    width: 100%;
+    background: linear-gradient(135deg, var(--accent) 0%, #c0205b 100%);
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 16px;
+    font-family: 'Syne', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.2s;
+    margin-top: 8px;
+    letter-spacing: 0.02em;
+  }
+  .calc-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(254,44,85,0.3); }
+
+  .sec-btn {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+  .sec-btn:hover { border-color: var(--accent2); box-shadow: 0 8px 24px rgba(37,244,238,0.1); }
+
+  /* RESULTS */
+  .results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+  .result-card {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+  }
+  .result-card.highlight {
+    background: linear-gradient(135deg, rgba(254,44,85,0.12) 0%, rgba(37,244,238,0.06) 100%);
+    border-color: rgba(254,44,85,0.3);
+  }
+  .result-card .label {
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+  }
+  .result-card .amount {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.6rem;
+    font-weight: 800;
+    color: var(--accent2);
+  }
+  .result-card.highlight .amount { color: var(--accent); font-size: 2rem; }
+  .result-card .sub { font-size: 11px; color: var(--muted); margin-top: 4px; }
+  .result-card .amount.negative { color: #ef4444; }
+  .result-card .amount.green { color: var(--green); }
+
+  /* BREAKDOWN BAR */
+  .breakdown { margin: 20px 0; }
+  .breakdown-row {
+    display: flex; align-items: center; gap: 12px;
+    margin-bottom: 10px;
+  }
+  .breakdown-row .bd-label {
+    width: 160px; font-size: 12px; color: var(--muted);
+    flex-shrink: 0;
+  }
+  .bd-bar-wrap {
+    flex: 1;
+    background: var(--surface2);
+    border-radius: 4px;
+    height: 8px;
+    overflow: hidden;
+  }
+  .bd-bar { height: 100%; border-radius: 4px; transition: width 0.6s ease; }
+  .breakdown-row .bd-val {
+    width: 80px; text-align: right;
+    font-size: 12px; font-weight: 600; color: var(--text);
+  }
+
+  /* NEW FEATURE BADGES */
+  .new-badge {
+    display: inline-block;
+    background: rgba(168,85,247,0.2);
+    border: 1px solid rgba(168,85,247,0.4);
+    color: var(--purple);
+    font-size: 9px;
+    padding: 2px 7px;
+    border-radius: 100px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    font-weight: 600;
+    vertical-align: middle;
+    margin-left: 6px;
+  }
+
+  /* SECTION HEADER */
+  .section-label {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 8px;
+  }
+
+  /* STRATEGY CARDS */
+  .strategy-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 24px;
+    margin-bottom: 16px;
+    border-left: 3px solid transparent;
+  }
+  .strategy-card.s1 { border-left-color: var(--accent); }
+  .strategy-card.s2 { border-left-color: var(--accent2); }
+  .strategy-card.s3 { border-left-color: var(--gold); }
+  .strategy-card.s4 { border-left-color: var(--purple); }
+  .strategy-card h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+  .strategy-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.7;
+  }
+  .strategy-card .tag {
+    display: inline-block;
+    font-size: 11px;
+    padding: 3px 10px;
+    border-radius: 100px;
+    font-weight: 500;
+    margin-bottom: 10px;
+  }
+  .tag-red { background: rgba(254,44,85,0.15); color: var(--accent); }
+  .tag-cyan { background: rgba(37,244,238,0.1); color: var(--accent2); }
+  .tag-gold { background: rgba(245,200,66,0.12); color: var(--gold); }
+  .tag-purple { background: rgba(168,85,247,0.12); color: var(--purple); }
+
+  /* RPM TABLE */
+  .rpm-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .rpm-table th {
+    text-align: left; padding: 10px 14px;
+    font-size: 11px; text-transform: uppercase;
+    letter-spacing: 0.05em; color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    font-weight: 500;
+  }
+  .rpm-table td { padding: 12px 14px; border-bottom: 1px solid rgba(255,255,255,0.04); }
+  .rpm-table tr:hover td { background: rgba(255,255,255,0.03); }
+  .rpm-bar-cell { width: 120px; }
+  .mini-bar {
+    height: 6px; border-radius: 3px;
+    background: linear-gradient(90deg, var(--accent2), var(--accent));
+    min-width: 4px;
+  }
+
+  /* GOAL PLANNER */
+  .milestone-row {
+    display: flex; align-items: center; gap: 16px;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .milestone-row:last-child { border-bottom: none; }
+  .milestone-num {
+    width: 40px; height: 40px;
+    background: var(--surface2);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--accent2);
+    flex-shrink: 0;
+  }
+  .milestone-info { flex: 1; }
+  .milestone-info h4 { font-size: 14px; font-weight: 600; margin-bottom: 2px; }
+  .milestone-info p { font-size: 12px; color: var(--muted); }
+  .milestone-val {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--gold);
+    text-align: right;
+  }
+
+  /* PULSE CALCULATOR */
+  .pulse-eligibility {
+    display: flex; gap: 16px; flex-wrap: wrap;
+    margin-bottom: 20px;
+  }
+  .elig-card {
+    flex: 1; min-width: 120px;
+    background: var(--surface2);
+    border-radius: 10px;
+    padding: 16px;
+    text-align: center;
+  }
+  .elig-card .elig-icon { font-size: 24px; margin-bottom: 6px; }
+  .elig-card .elig-label { font-size: 11px; color: var(--muted); margin-bottom: 4px; }
+  .elig-card .elig-val { font-size: 13px; font-weight: 600; }
+  .elig-card.met { border: 1px solid rgba(34,197,94,0.3); }
+  .elig-card.not-met { border: 1px solid rgba(254,44,85,0.3); }
+  .elig-card.met .elig-val { color: var(--green); }
+  .elig-card.not-met .elig-val { color: var(--accent); }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 40px 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+  }
+  .footer a { color: var(--accent2); text-decoration: none; }
+  .footer .disc {
+    max-width: 600px;
+    margin: 16px auto 0;
+    font-size: 11px;
+    color: rgba(122,122,154,0.6);
+    line-height: 1.7;
+  }
+
+  /* ALERT */
+  .alert {
+    background: rgba(37,244,238,0.07);
+    border: 1px solid rgba(37,244,238,0.2);
+    border-radius: 10px;
+    padding: 14px 18px;
+    font-size: 13px;
+    color: var(--accent2);
+    margin-bottom: 20px;
+    line-height: 1.6;
+  }
+  .alert.warn {
+    background: rgba(245,200,66,0.07);
+    border-color: rgba(245,200,66,0.2);
+    color: var(--gold);
+  }
+
+  /* SEARCH SCORE */
+  .score-meter {
+    position: relative;
+    height: 10px;
+    background: var(--surface2);
+    border-radius: 5px;
+    overflow: hidden;
+    margin: 8px 0;
+  }
+  .score-fill {
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    border-radius: 5px;
+    background: linear-gradient(90deg, var(--accent), var(--gold));
+    transition: width 0.6s ease;
+  }
+
+  .hidden { display: none; }
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge"><span class="dot"></span> Updated March 2026 — All New Features</div>
+  <h1>TikTok Revenue<br><span>Intelligence Suite</span></h1>
+  <p class="hero-sub">The most comprehensive TikTok monetization calculator for creators — updated with Creator Rewards Program 2026, TikTok Pulse, Scaled Live Rewards, Series, Smart Split & SEO scoring.</p>
+  <p class="byline">By <strong>Prof. Zaid Adib Ansari, ABD</strong> · The Balanced Middle Path Academy, LLC</p>
+  <div class="ayah-box">
+    ❝ And measure full when you measure, and weigh with an even balance. That is better and more suitable for final determination. ❞ — Quran 17:35
+  </div>
+</div>
+
+<!-- PLATFORM STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-pill">👥 <span>Global MAU:</span> <span class="val">1.9B</span></div>
+  <div class="stat-pill">⏱ <span>Avg. daily:</span> <span class="val">95 min/user</span></div>
+  <div class="stat-pill">🛒 <span>Shop GMV:</span> <span class="val">$84.3B</span></div>
+  <div class="stat-pill">💰 <span>Ad Revenue:</span> <span class="val">$34.8B</span></div>
+  <div class="stat-pill">📦 <span>Shop Sellers:</span> <span class="val">15M+</span></div>
+</div>
+
+<!-- TABS -->
+<div class="tab-nav">
+  <button class="tab-btn active" onclick="showTab('calculator')">📊 Revenue Calculator</button>
+  <button class="tab-btn" onclick="showTab('pulse')">⚡ TikTok Pulse</button>
+  <button class="tab-btn" onclick="showTab('series')">📚 Series & Smart Split</button>
+  <button class="tab-btn" onclick="showTab('search')">🔍 TikTok SEO Score</button>
+  <button class="tab-btn" onclick="showTab('goal')">🎯 Goal Planner</button>
+  <button class="tab-btn" onclick="showTab('strategy')">💡 Strategy Hub</button>
+</div>
+
+<div class="container">
+
+<!-- ═══════════════════════════════════════════
+     TAB 1 — FULL REVENUE CALCULATOR
+════════════════════════════════════════════ -->
+<div id="tab-calculator" class="tab-content active">
+
+  <div class="grid-2">
+    <div>
+      <!-- PROGRAM SELECT -->
+      <div class="card">
+        <div class="card-title"><div class="icon">🎯</div> Monetization Program</div>
+        <div class="field">
+          <label>Active Program</label>
+          <div class="toggle-group">
+            <input type="radio" name="program" id="p1" value="crp" checked>
+            <label for="p1">Creator Rewards</label>
+            <input type="radio" name="program" id="p2" value="pulse">
+            <label for="p2">TikTok Pulse</label>
+            <input type="radio" name="program" id="p3" value="both">
+            <label for="p3">Both</label>
+          </div>
+        </div>
+        <div class="field">
+          <label>Geographic Region</label>
+          <select id="region">
+            <option value="us">🇺🇸 United States ($1.80–3.50 RPM)</option>
+            <option value="uk">🇬🇧 United Kingdom ($1.40–2.80 RPM)</option>
+            <option value="ca">🇨🇦 Canada ($1.20–2.50 RPM)</option>
+            <option value="au">🇦🇺 Australia ($1.30–2.60 RPM)</option>
+            <option value="eu">🇪🇺 Western Europe ($1.00–2.00 RPM)</option>
+            <option value="gcc">🇸🇦 GCC Countries ($0.80–1.70 RPM)</option>
+            <option value="my" selected>🇲🇾 Malaysia/Singapore ($0.45–1.00 RPM)</option>
+            <option value="in">🇮🇳 India/Pakistan ($0.12–0.35 RPM)</option>
+            <option value="mena">🌍 MENA excl. GCC ($0.35–0.80 RPM)</option>
+            <option value="latam">🌎 Latin America ($0.30–0.70 RPM)</option>
+            <option value="af">🌍 Africa ($0.18–0.45 RPM)</option>
+            <option value="sea">🌏 SE Asia ($0.25–0.60 RPM)</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- VIDEO PERFORMANCE -->
+      <div class="card">
+        <div class="card-title"><div class="icon">📹</div> Video Performance</div>
+        <div class="field">
+          <label>Monthly Video Views</label>
+          <input type="number" id="views" value="500000" min="0">
+        </div>
+        <div class="field">
+          <label>Average Watch Time % <span class="tip" title="CRP requires 60%+ for qualified views">?</span></label>
+          <div class="range-val" id="watchDisplay">65%</div>
+          <input type="range" id="watchTime" min="10" max="100" value="65" oninput="document.getElementById('watchDisplay').textContent=this.value+'%'">
+          <div class="range-display"><span>10%</span><span>100%</span></div>
+        </div>
+        <div class="field">
+          <label>Engagement Rate % <span class="tip" title="Likes + Comments + Shares ÷ Views">?</span></label>
+          <div class="range-val" id="engDisplay">4.5%</div>
+          <input type="range" id="engagement" min="0.5" max="20" step="0.5" value="4.5" oninput="document.getElementById('engDisplay').textContent=this.value+'%'">
+          <div class="range-display"><span>0.5%</span><span>20%</span></div>
+        </div>
+        <div class="field">
+          <label>Videos Posted per Month</label>
+          <input type="number" id="videoCount" value="20" min="1">
+        </div>
+        <div class="field">
+          <label>% Views from Search <span class="new-badge">2026 New</span></label>
+          <div class="range-val" id="searchDisplay">15%</div>
+          <input type="range" id="searchViews" min="0" max="60" value="15" oninput="document.getElementById('searchDisplay').textContent=this.value+'%'">
+          <div class="range-display"><span>0%</span><span>60%</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <!-- ADDITIONAL STREAMS -->
+      <div class="card">
+        <div class="card-title"><div class="icon">💰</div> Additional Revenue Streams</div>
+        <div class="field">
+          <label>TikTok Shop Monthly Sales ($)</label>
+          <input type="number" id="shopSales" value="0" min="0">
+        </div>
+        <div class="field">
+          <label>Shop Commission Rate (%)</label>
+          <div class="range-val" id="commDisplay">10%</div>
+          <input type="range" id="commRate" min="1" max="25" value="10" oninput="document.getElementById('commDisplay').textContent=this.value+'%'">
+          <div class="range-display"><span>1%</span><span>25%</span></div>
+        </div>
+        <div class="field">
+          <label>LIVE Gifts Monthly ($) <span class="new-badge">Scaled Rewards</span></label>
+          <input type="number" id="liveGifts" value="0" min="0">
+        </div>
+        <div class="field">
+          <label>Scaled Rewards Bonus (%) <span class="new-badge">2026 New</span><span class="tip" title="TikTok's new Scaled Rewards adds a multiplier based on your LIVE consistency and viewer growth">?</span></label>
+          <div class="range-val" id="scaledDisplay">0%</div>
+          <input type="range" id="scaledBonus" min="0" max="50" value="0" oninput="document.getElementById('scaledDisplay').textContent=this.value+'%'">
+          <div class="range-display"><span>0%</span><span>50%</span></div>
+        </div>
+        <div class="field">
+          <label>Brand Deals Monthly ($)</label>
+          <input type="number" id="brandDeals" value="0" min="0">
+        </div>
+        <div class="field">
+          <label>TikTok Series Revenue ($) <span class="new-badge">2026 Feature</span></label>
+          <input type="number" id="seriesRev" value="0" min="0">
+        </div>
+        <div class="field">
+          <label>External Products / Courses ($)</label>
+          <input type="number" id="external" value="0" min="0">
+        </div>
+      </div>
+
+      <!-- EXPENSES & ROI -->
+      <div class="card">
+        <div class="card-title"><div class="icon">📊</div> ROI Analysis</div>
+        <div class="field">
+          <label>Monthly Production Costs ($)</label>
+          <input type="number" id="costs" value="0" min="0">
+        </div>
+        <div class="field">
+          <label>Hours Invested per Month</label>
+          <input type="number" id="hours" value="40" min="1">
+        </div>
+        <div class="field">
+          <label>Your Target Hourly Rate ($)</label>
+          <input type="number" id="hourlyRate" value="25" min="1">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="calc-btn" onclick="calculateRevenue()">⚡ Calculate Full Revenue Analysis</button>
+
+  <!-- RESULTS (hidden until calculated) -->
+  <div id="results" class="hidden" style="margin-top:24px;">
+    <div class="alert" id="results-alert"></div>
+
+    <div class="results-grid" id="results-grid"></div>
+
+    <!-- BREAKDOWN -->
+    <div class="card">
+      <div class="card-title"><div class="icon">📉</div> Revenue Breakdown</div>
+      <div class="breakdown" id="breakdown-bars"></div>
+    </div>
+
+    <!-- ELIGIBILITY CHECK -->
+    <div class="card">
+      <div class="card-title"><div class="icon">✅</div> Creator Rewards Eligibility Check</div>
+      <div class="pulse-eligibility" id="elig-cards"></div>
+      <div id="elig-verdict" style="font-size:13px;color:var(--muted);margin-top:8px;"></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB 2 — TIKTOK PULSE CALCULATOR
+════════════════════════════════════════════ -->
+<div id="tab-pulse" class="tab-content">
+  <div class="alert">
+    <strong>🆕 TikTok Pulse 2026:</strong> TikTok's ad-revenue sharing program places brand ads next to the top 4% of content. Updated Dec 2025: improved RPM structures and expanded eligible regions. You earn ~50% of ad revenue generated alongside your content.
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title"><div class="icon">⚡</div> Pulse Eligibility & Earnings</div>
+      <div class="field">
+        <label>Total Followers</label>
+        <input type="number" id="pulse-followers" value="100000" min="0">
+      </div>
+      <div class="field">
+        <label>Monthly Views</label>
+        <input type="number" id="pulse-views" value="2000000" min="0">
+      </div>
+      <div class="field">
+        <label>Niche Category</label>
+        <select id="pulse-niche">
+          <option value="1.8">Finance & Business (+80% premium)</option>
+          <option value="1.6">Tech & Gadgets (+60% premium)</option>
+          <option value="1.5">Health & Fitness (+50% premium)</option>
+          <option value="1.4">Beauty & Fashion (+40% premium)</option>
+          <option value="1.3">Food & Travel (+30% premium)</option>
+          <option value="1.2">Education (+20% premium)</option>
+          <option value="1.0" selected>General / Entertainment (baseline)</option>
+          <option value="0.7">Comedy / Memes (−30%)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Region</label>
+        <select id="pulse-region">
+          <option value="3.0">🇺🇸 United States (~$3.00 Pulse RPM)</option>
+          <option value="2.5">🇬🇧 United Kingdom (~$2.50 Pulse RPM)</option>
+          <option value="2.2">🇦🇺 Australia / Canada (~$2.20 Pulse RPM)</option>
+          <option value="1.8">🇪🇺 Western Europe (~$1.80 Pulse RPM)</option>
+          <option value="1.5">🇸🇦 GCC (~$1.50 Pulse RPM)</option>
+          <option value="0.9">🇲🇾 Malaysia / Singapore (~$0.90 Pulse RPM)</option>
+          <option value="0.5">🌏 Rest of SE Asia (~$0.50 Pulse RPM)</option>
+        </select>
+      </div>
+      <button class="calc-btn sec-btn" onclick="calcPulse()" style="margin-top:8px;">Calculate Pulse Earnings</button>
+    </div>
+    <div class="card">
+      <div class="card-title"><div class="icon">📈</div> Pulse Results</div>
+      <div id="pulse-results">
+        <p style="color:var(--muted);font-size:13px;">Enter your metrics and click Calculate to see your Pulse revenue potential.</p>
+        <br>
+        <div style="background:var(--surface2);border-radius:10px;padding:20px;font-size:13px;color:var(--muted);line-height:1.7;">
+          <strong style="color:var(--text);">Pulse Requirements (2026):</strong><br>
+          ✅ 100,000+ followers<br>
+          ✅ 18 years or older<br>
+          ✅ Posted 5+ videos in last 30 days<br>
+          ✅ Account in good standing<br>
+          ✅ Located in eligible region<br>
+          ✅ Content in top 4% engagement<br><br>
+          <strong style="color:var(--gold);">Key Advantage:</strong> Pulse pays separately from Creator Rewards — you can earn from BOTH simultaneously.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB 3 — SERIES & SMART SPLIT
+════════════════════════════════════════════ -->
+<div id="tab-series" class="tab-content">
+  <div class="alert">
+    <strong>📚 Series & Smart Split 2026:</strong> Series-based accounts have 65% higher retention rates. Smart Split lets you upload a 5–10 min video and TikTok auto-divides it into a serial sequence — keeping viewers engaged across multiple "episodes."
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title"><div class="icon">📚</div> Series Revenue Planner</div>
+      <div class="field">
+        <label>Series Price (per access) ($)</label>
+        <input type="number" id="series-price" value="9.99" min="0" step="0.01">
+      </div>
+      <div class="field">
+        <label>Number of Episodes</label>
+        <input type="number" id="series-eps" value="10" min="1">
+      </div>
+      <div class="field">
+        <label>Estimated Monthly Subscribers</label>
+        <input type="number" id="series-subs" value="50" min="0">
+      </div>
+      <div class="field">
+        <label>Content Niche Retention Lift</label>
+        <select id="series-niche">
+          <option value="1.65">Educational / How-To (+65% retention)</option>
+          <option value="1.5">Expert Commentary / Finance (+50%)</option>
+          <option value="1.4">Behind-the-Scenes / Documentary (+40%)</option>
+          <option value="1.3">Storytelling / Narrative (+30%)</option>
+          <option value="1.1">Entertainment / Comedy (+10%)</option>
+        </select>
+      </div>
+      <button class="calc-btn sec-btn" onclick="calcSeries()">Calculate Series Revenue</button>
+    </div>
+    <div class="card">
+      <div class="card-title"><div class="icon">✂️</div> Smart Split Optimizer</div>
+      <div class="field">
+        <label>Original Video Length (minutes)</label>
+        <input type="number" id="split-length" value="8" min="1" max="60">
+      </div>
+      <div class="field">
+        <label>Target Clip Length (minutes)</label>
+        <select id="split-clip">
+          <option value="1">1 min (max CRP eligible)</option>
+          <option value="1.5" selected>1.5 min (sweet spot)</option>
+          <option value="2">2 min</option>
+          <option value="3">3 min (high retention target)</option>
+        </select>
+      </div>
+      <button class="calc-btn sec-btn" onclick="calcSplit()">Optimize Split Strategy</button>
+      <div id="split-results" style="margin-top:16px;"></div>
+    </div>
+  </div>
+  <div id="series-results"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB 4 — TIKTOK SEO SCORE
+════════════════════════════════════════════ -->
+<div id="tab-search" class="tab-content">
+  <div class="alert">
+    <strong>🔍 TikTok SEO 2026:</strong> TikTok now integrates with Google Search — your video titles and captions appear in standard web results. The Local Feed (launched Feb 2026) also surfaces location-tagged content. Optimize like a search engine, not just a social feed.
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title"><div class="icon">🔍</div> Content SEO Scorer</div>
+      <div class="field">
+        <label>Video Title / Caption</label>
+        <input type="number" id="seo-title-len" value="0" min="0" max="200" placeholder="Character count of your caption">
+        <p style="font-size:11px;color:var(--muted);margin-top:4px;">Ideal: 100–150 characters with keywords</p>
+      </div>
+      <div class="field">
+        <label>Number of Relevant Hashtags</label>
+        <input type="number" id="seo-hashtags" value="5" min="0" max="30">
+      </div>
+      <div class="field">
+        <label>Has Location Tag?</label>
+        <div class="toggle-group">
+          <input type="radio" name="seo-loc" id="loc-yes" value="1" checked>
+          <label for="loc-yes">✅ Yes</label>
+          <input type="radio" name="seo-loc" id="loc-no" value="0">
+          <label for="loc-no">❌ No</label>
+        </div>
+      </div>
+      <div class="field">
+        <label>Spoken keyword in first 3 sec?</label>
+        <div class="toggle-group">
+          <input type="radio" name="seo-kw" id="kw-yes" value="1" checked>
+          <label for="kw-yes">✅ Yes</label>
+          <input type="radio" name="seo-kw" id="kw-no" value="0">
+          <label for="kw-no">❌ No</label>
+        </div>
+      </div>
+      <div class="field">
+        <label>Has on-screen text / captions?</label>
+        <div class="toggle-group">
+          <input type="radio" name="seo-cc" id="cc-yes" value="1" checked>
+          <label for="cc-yes">✅ Yes</label>
+          <input type="radio" name="seo-cc" id="cc-no" value="0">
+          <label for="cc-no">❌ No</label>
+        </div>
+      </div>
+      <div class="field">
+        <label>Video is part of a Series?</label>
+        <div class="toggle-group">
+          <input type="radio" name="seo-ser" id="ser-yes" value="1">
+          <label for="ser-yes">✅ Yes</label>
+          <input type="radio" name="seo-ser" id="ser-no" value="0" checked>
+          <label for="ser-no">❌ No</label>
+        </div>
+      </div>
+      <button class="calc-btn sec-btn" onclick="calcSEO()">Score My Content SEO</button>
+    </div>
+    <div class="card">
+      <div class="card-title"><div class="icon">📊</div> SEO Score Results</div>
+      <div id="seo-results">
+        <p style="color:var(--muted);font-size:13px;">Fill in your content details and click Score to get your TikTok SEO rating and recommendations.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB 5 — GOAL PLANNER
+════════════════════════════════════════════ -->
+<div id="tab-goal" class="tab-content">
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-title"><div class="icon">🎯</div> Reverse-Engineer Your Income Goal</div>
+      <div class="field">
+        <label>Monthly Income Goal ($)</label>
+        <input type="number" id="goal-income" value="3000" min="100">
+      </div>
+      <div class="field">
+        <label>Geographic Region</label>
+        <select id="goal-region">
+          <option value="2.5">🇺🇸 United States</option>
+          <option value="2.0">🇬🇧 United Kingdom</option>
+          <option value="1.7">🇨🇦 Canada / Australia</option>
+          <option value="1.4">🇪🇺 Western Europe</option>
+          <option value="1.2">🇸🇦 GCC Countries</option>
+          <option value="0.7" selected>🇲🇾 Malaysia / Singapore</option>
+          <option value="0.2">🇮🇳 India / Pakistan</option>
+          <option value="0.5">🌍 MENA excl. GCC</option>
+          <option value="0.45">🌎 Latin America</option>
+          <option value="0.3">🌍 Africa</option>
+          <option value="0.4">🌏 SE Asia</option>
+        </select>
+      </div>
+      <div class="field">
+        <label>Videos Posted per Month</label>
+        <input type="number" id="goal-videos" value="20" min="1">
+      </div>
+      <div class="field">
+        <label>Average Watch Time %</label>
+        <div class="range-val" id="goalWatchDisplay">65%</div>
+        <input type="range" id="goal-watch" min="30" max="100" value="65" oninput="document.getElementById('goalWatchDisplay').textContent=this.value+'%'">
+        <div class="range-display"><span>30%</span><span>100%</span></div>
+      </div>
+      <div class="field">
+        <label>Revenue Mix Strategy</label>
+        <select id="goal-mix">
+          <option value="crp">CRP Only (higher view requirement)</option>
+          <option value="balanced" selected>Balanced (CRP + Shop + Brand Deals)</option>
+          <option value="shop">Shop-Heavy (lower view requirement)</option>
+          <option value="live">LIVE-Heavy (community-focused)</option>
+        </select>
+      </div>
+      <button class="calc-btn" onclick="calcGoal()">🎯 Show Me What It Takes</button>
+    </div>
+    <div class="card">
+      <div class="card-title"><div class="icon">🗺️</div> Your Roadmap</div>
+      <div id="goal-results">
+        <p style="color:var(--muted);font-size:13px;">Set your income goal and click the button to see your personalized roadmap.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     TAB 6 — STRATEGY HUB
+════════════════════════════════════════════ -->
+<div id="tab-strategy" class="tab-content">
+  <div class="alert">
+    <strong>📖 2026 Platform Reality:</strong> TikTok now integrates with Google Search, has 1.9B MAU, $84B in Shop GMV, and has expanded the CRP to include search views. The creator economy has fundamentally shifted from entertainment to commerce.
+  </div>
+
+  <div class="strategy-card s1">
+    <div class="tag tag-red">🆕 Dec 2025 Update</div>
+    <h3>Creator Rewards Program — 3 Major Changes</h3>
+    <p>TikTok announced significant updates in Dec 2025: (1) Improved RPM structures — qualified views now pay more; (2) Search views now count as qualified views, rewarding SEO-optimized content; (3) Shift to regionally eligible audiences — your audience's region, not yours, determines RPM. This means a Malaysian creator with a US audience earns US rates.</p>
+  </div>
+
+  <div class="strategy-card s2">
+    <div class="tag tag-cyan">🆕 2026 Feature</div>
+    <h3>TikTok Scaled Live Rewards — The LIVE Economy</h3>
+    <p>Launched early 2026, Scaled Rewards adds a multiplier to your LIVE gift income based on consistency and viewer growth. Over 34% of TikTok users have purchased during a live stream; 52% have done so repeatedly. LIVE is no longer just gifts — it's your highest-converting sales channel. Treat every LIVE as a product launch, not a casual hangout.</p>
+  </div>
+
+  <div class="strategy-card s3">
+    <div class="tag tag-gold">🆕 2026 Feature</div>
+    <h3>Local Feed — The Local Business Opportunity</h3>
+    <p>Launched Feb 2026 in the US (already live in UK, France, Italy, Germany since Dec 2025), the Local Feed surfaces geo-tagged content. 46% of TikTok users have visited a local business after discovering it on TikTok. If you run BMPA events, workshops, or local consulting, geo-tag every post immediately.</p>
+  </div>
+
+  <div class="strategy-card s4">
+    <div class="tag tag-purple">Strategy</div>
+    <h3>The Creed-to-Commerce TikTok Stack (Prof. Ansari's Model)</h3>
+    <p>For GCC/Malaysia creators: TikTok CRP generates baseline income from qualified views → TikTok Shop drives halal product sales → LIVE with Scaled Rewards builds community trust → Series creates premium paid content → External digital products (Payhip/Gumroad) serve the high-value audience TikTok discovered. The platform is your discovery engine, not your bank account.</p>
+  </div>
+
+  <div class="strategy-card s1">
+    <div class="tag tag-red">Watch Time</div>
+    <h3>The 60% Watch Time Rule — Non-Negotiable</h3>
+    <p>Creator Rewards only counts "qualified views" — 60%+ watch time. A 90-second video needs 54+ seconds of engagement. Hook in the first 2 seconds, deliver value by second 10, add a pattern interrupt at 30 seconds, and close with a clear CTA. Without this, your view count is just a vanity metric paying $0.</p>
+  </div>
+
+  <div class="strategy-card s2">
+    <div class="tag tag-cyan">Islamic Business</div>
+    <h3>Halal Creator Principles (Ahlus Sunnah Standard)</h3>
+    <p>Avoid deceptive thumbnails and misleading hooks (gharar in advertising). Do not promote haram products — alcohol, gambling, riba-based financial products. Be transparent about sponsorships and paid partnerships. "The honest merchant will be with the Prophets, the Siddiqeen, and the Shuhadaa" (Tirmidhi). Sustainable creator income is built on barakah, not manipulation.</p>
+  </div>
+
+  <!-- RPM TABLE -->
+  <div class="card" style="margin-top:20px;">
+    <div class="card-title"><div class="icon">🌍</div> 2026 Regional RPM Reference Table</div>
+    <table class="rpm-table">
+      <thead>
+        <tr>
+          <th>Region</th>
+          <th>CRP RPM Range</th>
+          <th>Pulse RPM</th>
+          <th>Relative Scale</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>🇺🇸 United States</td><td>$1.80–$3.50</td><td>~$3.00</td><td class="rpm-bar-cell"><div class="mini-bar" style="width:100%"></div></td></tr>
+        <tr><td>🇬🇧 United Kingdom</td><td>$1.40–$2.80</td><td>~$2.50</td><td><div class="mini-bar" style="width:80%"></div></td></tr>
+        <tr><td>🇨🇦 Canada</td><td>$1.20–$2.50</td><td>~$2.20</td><td><div class="mini-bar" style="width:72%"></div></td></tr>
+        <tr><td>🇦🇺 Australia</td><td>$1.30–$2.60</td><td>~$2.20</td><td><div class="mini-bar" style="width:74%"></div></td></tr>
+        <tr><td>🇪🇺 Western Europe</td><td>$1.00–$2.00</td><td>~$1.80</td><td><div class="mini-bar" style="width:60%"></div></td></tr>
+        <tr><td>🇸🇦 GCC Countries</td><td>$0.80–$1.70</td><td>~$1.50</td><td><div class="mini-bar" style="width:50%"></div></td></tr>
+        <tr><td>🇲🇾 Malaysia/Singapore</td><td>$0.45–$1.00</td><td>~$0.90</td><td><div class="mini-bar" style="width:30%"></div></td></tr>
+        <tr><td>🌍 MENA excl. GCC</td><td>$0.35–$0.80</td><td>~$0.70</td><td><div class="mini-bar" style="width:24%"></div></td></tr>
+        <tr><td>🌏 SE Asia</td><td>$0.25–$0.60</td><td>~$0.50</td><td><div class="mini-bar" style="width:18%"></div></td></tr>
+        <tr><td>🇮🇳 India/Pakistan</td><td>$0.12–$0.35</td><td>~$0.30</td><td><div class="mini-bar" style="width:10%"></div></td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+</div><!-- /container -->
+
+<!-- FOOTER -->
+<div class="footer">
+  <strong style="color:var(--text);">The Balanced Middle Path Academy, LLC</strong><br>
+  Principal Consultant: Prof. Zaid Adib Ansari, ABD<br>
+  30+ Years in Higher Education | Business Intelligence for the Creator Economy<br>
+  <a href="https://www.linkedin.com/in/zaidadibansari/" target="_blank">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="mailto:zaid@balancedmiddlepath.com">zaid@balancedmiddlepath.com</a> &nbsp;|&nbsp;
+  <a href="https://thebalancedmiddlepath.com" target="_blank">thebalancedmiddlepath.com</a>
+  <div class="disc">
+    ⚠️ Revenue projections are estimates based on industry averages as of March 2026. Actual earnings depend on content quality, consistency, audience engagement, niche, and market conditions. This tool is for educational purposes only and does not guarantee income. RPM figures are updated based on publicly available creator economy research.
+  </div>
+  <p style="margin-top:12px;font-size:11px;">© 2026 The Balanced Middle Path Academy, LLC. All rights reserved.</p>
+</div>
+
+<script>
+// ═══ REGION RPM DATA (updated 2026) ═══
+const RPM_DATA = {
+  us:   {min:1.80, max:3.50, pulse:3.00},
+  uk:   {min:1.40, max:2.80, pulse:2.50},
+  ca:   {min:1.20, max:2.50, pulse:2.20},
+  au:   {min:1.30, max:2.60, pulse:2.20},
+  eu:   {min:1.00, max:2.00, pulse:1.80},
+  gcc:  {min:0.80, max:1.70, pulse:1.50},
+  my:   {min:0.45, max:1.00, pulse:0.90},
+  in:   {min:0.12, max:0.35, pulse:0.30},
+  mena: {min:0.35, max:0.80, pulse:0.70},
+  latam:{min:0.30, max:0.70, pulse:0.60},
+  af:   {min:0.18, max:0.45, pulse:0.40},
+  sea:  {min:0.25, max:0.60, pulse:0.50}
+};
+
+function showTab(id) {
+  document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  event.target.classList.add('active');
+}
+
+function fmt(n) {
+  return '$' + n.toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+}
+
+// ═══ MAIN CALCULATOR ═══
+function calculateRevenue() {
+  const region = document.getElementById('region').value;
+  const rpm = RPM_DATA[region];
+  const avgRPM = (rpm.min + rpm.max) / 2;
+
+  const views = parseFloat(document.getElementById('views').value) || 0;
+  const watchPct = parseFloat(document.getElementById('watchTime').value) / 100;
+  const engagement = parseFloat(document.getElementById('engagement').value) / 100;
+  const videoCount = parseFloat(document.getElementById('videoCount').value) || 1;
+  const searchViewsPct = parseFloat(document.getElementById('searchViews').value) / 100;
+
+  const shopSales = parseFloat(document.getElementById('shopSales').value) || 0;
+  const commRate = parseFloat(document.getElementById('commRate').value) / 100;
+  const liveGifts = parseFloat(document.getElementById('liveGifts').value) || 0;
+  const scaledBonus = parseFloat(document.getElementById('scaledBonus').value) / 100;
+  const brandDeals = parseFloat(document.getElementById('brandDeals').value) || 0;
+  const seriesRev = parseFloat(document.getElementById('seriesRev').value) || 0;
+  const external = parseFloat(document.getElementById('external').value) || 0;
+
+  const costs = parseFloat(document.getElementById('costs').value) || 0;
+  const hours = parseFloat(document.getElementById('hours').value) || 1;
+  const hourlyTarget = parseFloat(document.getElementById('hourlyRate').value) || 25;
+
+  const program = document.querySelector('input[name=program]:checked').value;
+
+  // Qualified views (60%+ watch time multiplier)
+  const qualMultiplier = watchPct >= 0.6 ? 1.0 : (watchPct / 0.6);
+  // Search views now count as qualified (Dec 2025 update)
+  const searchBoost = 1 + (searchViewsPct * 0.15); // search views add 15% RPM boost
+  const qualifiedViews = views * qualMultiplier * searchBoost;
+
+  let crpRevenue = 0;
+  let pulseRevenue = 0;
+
+  if (program === 'crp' || program === 'both') {
+    crpRevenue = (qualifiedViews / 1000) * avgRPM;
+  }
+  if (program === 'pulse' || program === 'both') {
+    // Pulse: top 4% of content, ~50% revenue share
+    const pulseEligible = engagement >= 0.04 ? 1.0 : (engagement / 0.04);
+    pulseRevenue = (views / 1000) * rpm.pulse * 0.5 * pulseEligible;
+  }
+
+  const shopIncome = shopSales * commRate;
+  const liveIncome = liveGifts * (1 + scaledBonus);
+
+  const grossRevenue = crpRevenue + pulseRevenue + shopIncome + liveIncome + brandDeals + seriesRev + external;
+  const netRevenue = grossRevenue - costs;
+  const actualHourly = netRevenue / hours;
+  const opportunityCost = hours * hourlyTarget;
+  const roi = costs > 0 ? ((netRevenue - costs) / costs) * 100 : 0;
+
+  // Show results
+  document.getElementById('results').classList.remove('hidden');
+
+  const alertEl = document.getElementById('results-alert');
+  if (watchPct < 0.6) {
+    alertEl.className = 'alert warn';
+    alertEl.innerHTML = `⚠️ Watch time is ${Math.round(watchPct*100)}% — below the 60% threshold. Only ${Math.round(qualMultiplier*100)}% of your views qualify for Creator Rewards. Focus on hook quality and retention editing to unlock full earnings.`;
+  } else {
+    alertEl.className = 'alert';
+    alertEl.innerHTML = `✅ Watch time is ${Math.round(watchPct*100)}% — above the 60% threshold. All your views qualify for Creator Rewards. Search views (${Math.round(searchViewsPct*100)}%) add an additional RPM boost from the Dec 2025 update.`;
+  }
+
+  const grid = document.getElementById('results-grid');
+  grid.innerHTML = `
+    <div class="result-card highlight">
+      <div class="label">Total Monthly Revenue</div>
+      <div class="amount">${fmt(grossRevenue)}</div>
+      <div class="sub">Gross earnings</div>
+    </div>
+    <div class="result-card">
+      <div class="label">Net After Costs</div>
+      <div class="amount ${netRevenue>=0?'green':'negative'}">${fmt(netRevenue)}</div>
+      <div class="sub">−${fmt(costs)} expenses</div>
+    </div>
+    <div class="result-card">
+      <div class="label">Creator Rewards</div>
+      <div class="amount">${fmt(crpRevenue)}</div>
+      <div class="sub">${Math.round(qualifiedViews/1000)}K qualified views</div>
+    </div>
+    <div class="result-card">
+      <div class="label">TikTok Pulse</div>
+      <div class="amount">${fmt(pulseRevenue)}</div>
+      <div class="sub">Ad rev share</div>
+    </div>
+    <div class="result-card">
+      <div class="label">Shop Commission</div>
+      <div class="amount">${fmt(shopIncome)}</div>
+      <div class="sub">${Math.round(commRate*100)}% of ${fmt(shopSales)}</div>
+    </div>
+    <div class="result-card">
+      <div class="label">LIVE (incl. Scaled)</div>
+      <div class="amount">${fmt(liveIncome)}</div>
+      <div class="sub">+${Math.round(scaledBonus*100)}% Scaled bonus</div>
+    </div>
+    <div class="result-card">
+      <div class="label">Actual Hourly Rate</div>
+      <div class="amount ${actualHourly>=hourlyTarget?'green':'negative'}">${fmt(actualHourly)}/hr</div>
+      <div class="sub">Target: ${fmt(hourlyTarget)}/hr</div>
+    </div>
+    <div class="result-card">
+      <div class="label">Annual Projection</div>
+      <div class="amount">${fmt(grossRevenue*12)}</div>
+      <div class="sub">If consistent</div>
+    </div>
+  `;
+
+  // Breakdown bars
+  const streams = [
+    {label:'Creator Rewards', val:crpRevenue, color:'#fe2c55'},
+    {label:'TikTok Pulse', val:pulseRevenue, color:'#a855f7'},
+    {label:'Shop Commission', val:shopIncome, color:'#25f4ee'},
+    {label:'LIVE + Scaled', val:liveIncome, color:'#f5c842'},
+    {label:'Brand Deals', val:brandDeals, color:'#22c55e'},
+    {label:'Series Revenue', val:seriesRev, color:'#fb923c'},
+    {label:'External Products', val:external, color:'#60a5fa'},
+  ].filter(s => s.val > 0);
+
+  const maxVal = Math.max(...streams.map(s=>s.val), 1);
+  const barsEl = document.getElementById('breakdown-bars');
+  barsEl.innerHTML = streams.map(s => `
+    <div class="breakdown-row">
+      <div class="bd-label">${s.label}</div>
+      <div class="bd-bar-wrap"><div class="bd-bar" style="width:${(s.val/maxVal)*100}%;background:${s.color}"></div></div>
+      <div class="bd-val">${fmt(s.val)}</div>
+    </div>
+  `).join('') || '<p style="color:var(--muted);font-size:13px;">Add revenue streams above to see breakdown.</p>';
+
+  // Eligibility
+  const elig = [
+    {icon:'👥', label:'10K+ Followers', met: true, val:'Required (enter below)'},
+    {icon:'👁️', label:'100K Views/30d', met: views >= 100000, val: views>=100000 ? `✅ ${(views/1000).toFixed(0)}K` : `❌ Need ${((100000-views)/1000).toFixed(0)}K more`},
+    {icon:'⏱️', label:'60% Watch Time', met: watchPct >= 0.6, val: watchPct>=0.6 ? `✅ ${Math.round(watchPct*100)}%` : `❌ ${Math.round(watchPct*100)}% (need 60%)`},
+    {icon:'📅', label:'18+ Years Old', met: true, val:'✅ Assumed'},
+    {icon:'🌍', label:'Eligible Region', met: true, val:'✅ Assumed'},
+  ];
+  document.getElementById('elig-cards').innerHTML = elig.map(e => `
+    <div class="elig-card ${e.met?'met':'not-met'}">
+      <div class="elig-icon">${e.icon}</div>
+      <div class="elig-label">${e.label}</div>
+      <div class="elig-val">${e.val}</div>
+    </div>
+  `).join('');
+  document.getElementById('elig-verdict').innerHTML = views >= 100000 && watchPct >= 0.6
+    ? '<span style="color:var(--green);">✅ You appear eligible for the Creator Rewards Program based on views and watch time.</span>'
+    : '<span style="color:var(--accent);">⚠️ You do not yet meet all CRP thresholds. Focus on the criteria marked above.</span>';
+}
+
+// ═══ PULSE CALCULATOR ═══
+function calcPulse() {
+  const followers = parseFloat(document.getElementById('pulse-followers').value) || 0;
+  const views = parseFloat(document.getElementById('pulse-views').value) || 0;
+  const niche = parseFloat(document.getElementById('pulse-niche').value);
+  const rpm = parseFloat(document.getElementById('pulse-region').value);
+
+  const eligible = followers >= 100000;
+  const pulseRPM = rpm * niche * 0.5; // ~50% revenue share
+  const monthly = (views / 1000) * pulseRPM;
+  const annual = monthly * 12;
+
+  document.getElementById('pulse-results').innerHTML = `
+    <div class="elig-card ${eligible?'met':'not-met'}" style="margin-bottom:16px;border-radius:10px;padding:16px;">
+      <div class="elig-icon">${eligible?'✅':'❌'}</div>
+      <div class="elig-label">Pulse Eligibility (100K followers)</div>
+      <div class="elig-val">${eligible ? `${(followers/1000).toFixed(0)}K — Eligible!` : `${(followers/1000).toFixed(0)}K — Need ${((100000-followers)/1000).toFixed(0)}K more`}</div>
+    </div>
+    <div class="results-grid">
+      <div class="result-card highlight">
+        <div class="label">Monthly Pulse Est.</div>
+        <div class="amount">${fmt(monthly)}</div>
+        <div class="sub">~${pulseRPM.toFixed(2)} effective RPM</div>
+      </div>
+      <div class="result-card">
+        <div class="label">Annual Projection</div>
+        <div class="amount">${fmt(annual)}</div>
+        <div class="sub">If consistent</div>
+      </div>
+    </div>
+    <div style="font-size:12px;color:var(--muted);line-height:1.7;margin-top:12px;">
+      <strong style="color:var(--text);">Key insight:</strong> Pulse pays <em>separately</em> from Creator Rewards — you can earn from both programs simultaneously. Focus on getting into the top 4% of your niche's engagement to consistently qualify. Finance and business niches receive the highest Pulse RPMs.
+    </div>
+  `;
+}
+
+// ═══ SERIES CALCULATOR ═══
+function calcSeries() {
+  const price = parseFloat(document.getElementById('series-price').value) || 9.99;
+  const eps = parseInt(document.getElementById('series-eps').value) || 10;
+  const subs = parseInt(document.getElementById('series-subs').value) || 0;
+  const lift = parseFloat(document.getElementById('series-niche').value);
+
+  const monthlyRevenue = price * subs;
+  const retentionBoost = lift;
+  const annualRevenue = monthlyRevenue * 12;
+  const perEpRevenue = monthlyRevenue / eps;
+
+  document.getElementById('series-results').innerHTML = `
+    <div class="card" style="margin-top:20px;">
+      <div class="card-title"><div class="icon">📚</div> Series Revenue Projection</div>
+      <div class="results-grid">
+        <div class="result-card highlight">
+          <div class="label">Monthly Series Revenue</div>
+          <div class="amount">${fmt(monthlyRevenue)}</div>
+          <div class="sub">${subs} subscribers × ${fmt(price)}</div>
+        </div>
+        <div class="result-card">
+          <div class="label">Annual Revenue</div>
+          <div class="amount">${fmt(annualRevenue)}</div>
+          <div class="sub">At current rate</div>
+        </div>
+        <div class="result-card">
+          <div class="label">Revenue Per Episode</div>
+          <div class="amount">${fmt(perEpRevenue)}</div>
+          <div class="sub">${eps} episodes</div>
+        </div>
+        <div class="result-card">
+          <div class="label">Retention Multiplier</div>
+          <div class="amount">${retentionBoost.toFixed(1)}×</div>
+          <div class="sub">vs. standalone posts</div>
+        </div>
+      </div>
+      <p style="font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7;">
+        <strong style="color:var(--text);">Strategy tip:</strong> Series-based accounts average 65% higher retention. Price your series at a value that reflects the transformation — $9.99 for 10 episodes of expert content is equivalent to $1/ep, which most audiences consider fair. Consider a free "episode 1" strategy to drive conversions.
+      </p>
+    </div>
+  `;
+}
+
+function calcSplit() {
+  const length = parseFloat(document.getElementById('split-length').value) || 5;
+  const clipLen = parseFloat(document.getElementById('split-clip').value);
+  const clips = Math.floor(length / clipLen);
+  const totalViews = clips * 150000; // estimated reach multiplier
+
+  document.getElementById('split-results').innerHTML = `
+    <div style="background:var(--surface2);border-radius:10px;padding:16px;font-size:13px;line-height:1.8;">
+      <div style="font-family:'Syne',sans-serif;font-size:20px;font-weight:700;color:var(--accent2);margin-bottom:8px;">${clips} clips</div>
+      from one ${length}-min video<br>
+      <span style="color:var(--muted);">Each ~${clipLen} min · Est. reach: ${(totalViews/1000).toFixed(0)}K+ combined views</span><br><br>
+      <strong style="color:var(--text);">✅ Smart Split Strategy:</strong><br>
+      <span style="color:var(--muted);">Upload once → auto-split → TikTok creates a viewing chain. Users who watch clip 1 are automatically shown clip 2. This compounds your session time and boosts CRP qualified views without extra editing.</span>
+    </div>
+  `;
+}
+
+// ═══ SEO SCORER ═══
+function calcSEO() {
+  const titleLen = parseInt(document.getElementById('seo-title-len').value) || 0;
+  const hashtags = parseInt(document.getElementById('seo-hashtags').value) || 0;
+  const hasLoc = parseInt(document.querySelector('input[name=seo-loc]:checked').value);
+  const hasKw = parseInt(document.querySelector('input[name=seo-kw]:checked').value);
+  const hasCC = parseInt(document.querySelector('input[name=seo-cc]:checked').value);
+  const hasSeries = parseInt(document.querySelector('input[name=seo-ser]:checked').value);
+
+  let score = 0;
+  const tips = [];
+
+  // Caption length (0-25pts)
+  if (titleLen >= 100 && titleLen <= 150) { score += 25; }
+  else if (titleLen >= 50 && titleLen < 100) { score += 15; tips.push('📝 Extend caption to 100–150 chars with keywords'); }
+  else if (titleLen > 150) { score += 18; tips.push('📝 Caption is long — ensure first 100 chars have keywords'); }
+  else { score += 5; tips.push('📝 Caption too short — add keyword-rich description'); }
+
+  // Hashtags (0-20pts)
+  if (hashtags >= 3 && hashtags <= 7) { score += 20; }
+  else if (hashtags > 7) { score += 12; tips.push('#️⃣ Too many hashtags (>7) dilutes signal — use 3–7 specific tags'); }
+  else { score += hashtags * 4; tips.push('#️⃣ Add 3–7 relevant hashtags'); }
+
+  // Location (0-20pts)
+  if (hasLoc) { score += 20; }
+  else { tips.push('📍 Add location tag — enables Local Feed discovery (launched Feb 2026)'); }
+
+  // Spoken keyword (0-20pts)
+  if (hasKw) { score += 20; }
+  else { tips.push('🗣️ Say your main keyword in the first 3 seconds — TikTok indexes speech'); }
+
+  // Captions/text overlay (0-10pts)
+  if (hasCC) { score += 10; }
+  else { tips.push('💬 Add on-screen text/captions — boosts accessibility and search indexing'); }
+
+  // Series (0-5pts)
+  if (hasSeries) { score += 5; }
+  else { tips.push('📚 Consider adding to a Series for 65% better retention'); }
+
+  const grade = score >= 85 ? {label:'Excellent', color:'var(--green)'} :
+                score >= 70 ? {label:'Good', color:'var(--accent2)'} :
+                score >= 50 ? {label:'Fair', color:'var(--gold)'} :
+                {label:'Needs Work', color:'var(--accent)'};
+
+  document.getElementById('seo-results').innerHTML = `
+    <div style="text-align:center;margin-bottom:20px;">
+      <div style="font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:${grade.color}">${score}</div>
+      <div style="font-size:18px;font-weight:700;color:${grade.color}">${grade.label}</div>
+      <div style="font-size:12px;color:var(--muted);">TikTok SEO Score / 100</div>
+    </div>
+    <div class="score-meter"><div class="score-fill" style="width:${score}%"></div></div>
+    ${tips.length > 0 ? `
+    <div style="margin-top:20px;">
+      <div class="section-label">Recommendations</div>
+      ${tips.map(t => `<div style="font-size:12px;color:var(--muted);padding:8px 0;border-bottom:1px solid var(--border);line-height:1.6;">${t}</div>`).join('')}
+    </div>` : '<div style="color:var(--green);font-size:13px;margin-top:16px;">✅ Your content is fully optimized for TikTok SEO!</div>'}
+  `;
+}
+
+// ═══ GOAL PLANNER ═══
+function calcGoal() {
+  const goal = parseFloat(document.getElementById('goal-income').value) || 3000;
+  const rpm = parseFloat(document.getElementById('goal-region').value);
+  const videos = parseInt(document.getElementById('goal-videos').value) || 20;
+  const watchPct = parseFloat(document.getElementById('goal-watch').value) / 100;
+  const mix = document.getElementById('goal-mix').value;
+
+  let mixRatios = {crp:0.6, shop:0.15, live:0.15, brand:0.1};
+  if (mix === 'crp') mixRatios = {crp:0.85, shop:0.05, live:0.05, brand:0.05};
+  if (mix === 'shop') mixRatios = {crp:0.3, shop:0.45, live:0.1, brand:0.15};
+  if (mix === 'live') mixRatios = {crp:0.3, shop:0.1, live:0.5, brand:0.1};
+
+  const crpGoal = goal * mixRatios.crp;
+  const shopGoal = goal * mixRatios.shop;
+  const liveGoal = goal * mixRatios.live;
+  const brandGoal = goal * mixRatios.brand;
+
+  const viewsNeeded = (crpGoal / rpm) * 1000 * (watchPct >= 0.6 ? 1 : 0.6/watchPct);
+  const viewsPerVideo = viewsNeeded / videos;
+  const shopSalesNeeded = shopGoal / 0.1;
+  const liveDays = Math.ceil(liveGoal / 150);
+
+  document.getElementById('goal-results').innerHTML = `
+    <div class="alert warn" style="margin-bottom:16px;">
+      To earn ${fmt(goal)}/mo with your selected mix in your region:
+    </div>
+    <div class="milestone-row">
+      <div class="milestone-num">1</div>
+      <div class="milestone-info">
+        <h4>Creator Rewards (${Math.round(mixRatios.crp*100)}% of goal)</h4>
+        <p>Need ~${(viewsNeeded/1000000).toFixed(1)}M qualified monthly views<br>
+        That's ~${Math.round(viewsPerVideo/1000)}K views per video (${videos} videos/mo)</p>
+      </div>
+      <div class="milestone-val">${fmt(crpGoal)}/mo</div>
+    </div>
+    <div class="milestone-row">
+      <div class="milestone-num">2</div>
+      <div class="milestone-info">
+        <h4>TikTok Shop (${Math.round(mixRatios.shop*100)}% of goal)</h4>
+        <p>Need ~${fmt(shopSalesNeeded)} in product sales at 10% commission<br>
+        Focus on products you genuinely use and endorse</p>
+      </div>
+      <div class="milestone-val">${fmt(shopGoal)}/mo</div>
+    </div>
+    <div class="milestone-row">
+      <div class="milestone-num">3</div>
+      <div class="milestone-info">
+        <h4>LIVE + Scaled Rewards (${Math.round(mixRatios.live*100)}% of goal)</h4>
+        <p>Need ~${liveDays} LIVE sessions/month (~${fmt(150)}/session average)<br>
+        Scaled Rewards adds a multiplier for consistency</p>
+      </div>
+      <div class="milestone-val">${fmt(liveGoal)}/mo</div>
+    </div>
+    <div class="milestone-row">
+      <div class="milestone-num">4</div>
+      <div class="milestone-info">
+        <h4>Brand Deals (${Math.round(mixRatios.brand*100)}% of goal)</h4>
+        <p>1–2 brand deals/month for a micro-creator<br>
+        Use TikTok Creator Marketplace (TCM) to connect with brands</p>
+      </div>
+      <div class="milestone-val">${fmt(brandGoal)}/mo</div>
+    </div>
+    <div style="background:var(--surface2);border-radius:10px;padding:14px;margin-top:12px;font-size:12px;color:var(--muted);line-height:1.7;">
+      <strong style="color:var(--gold);">Prof. Ansari's Honest Assessment:</strong><br>
+      For Global South creators in Malaysia/Singapore, Creator Rewards alone cannot replace a full salary without millions of views. The path to ${fmt(goal)}/month fastest is: Build a high-ticket external offer (consulting, course, coaching) and use TikTok as the top-of-funnel discovery engine. Let TikTok find your audience — let your product monetize them.
+    </div>
+  `;
+}
+</script>
+</body>
+</html>
